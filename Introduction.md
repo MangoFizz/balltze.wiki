@@ -1,4 +1,4 @@
-# Introduction
+# What is Balltze?
 Balltze is a mod for Halo: Combat Evolved PC releases that provides a powerful API that allows to create mods for the game in a simple way. It provides a C++ library with a lot of functions and structures from the game that can be used by other DLLs to modify its behavior and add new features. It also has an scripting engine that allows to create plugins in Lua, having access to the same functions and structures as the C++ library.
 
 It also aims to restore the original Halo: Combat Evolved experience in the PC releases of the game, by fixing bugs and adding missing features from the original Xbox version.
